@@ -90,13 +90,14 @@ main {
     max-width: 80%;
     padding: 2%;
     line-height: 132%;
+    /* white-space: pre-line; */
 }
 
-.text br {
+/* .text br {
     content: "";
     display: block;
     margin-bottom: 1em;
-}
+} */
 
 img {
     display: block;
